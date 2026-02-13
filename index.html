@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <button onclick="trocarCalculadora('imc')">Calculadora IMC</button>
+        <button onclick="trocarCalculadora('gorjeta')">Gorjetas</button>
+        <button onclick="trocarCalculadora('moeda')">Conversor de Moedas</button>
+    </nav>
+    <hr>
+    
+    <div id="calc-imc" class="calculadora" >
+        <h3>Calculadora de IMC</h3>
+        <input type="number"  id="peso" placeholder="Peso (kg)">
+        <input type="number"  id="altura" placeholder="Altura (ex:1.75)">
+        <button onclick="executarIMC()">Calculadora</button>
+        <p id="resultado-imc"></p>
+    </div>
+    <div id="calc-gorjeta" class="calculadora" style="display:none">
+        <h3>Calculadora de Gorjetas</h3>
+        <input type="number" id="conta" placeholder="Valor da Conta">
+        <button onclick="executarGorjeta()">Calcular 10%</button>
+        <p id="resultado-gorjeta"></p>
+    </div>
+    <div id="calc-moeda" class="calculadora" style="display:none">
+        <h3>Conversor Real -> Dólar</h3>
+        <input type="number" id="reais" placeholder="Valor em R$">
+        <button onclick="executarMoeda()">Converter</button>
+        <p id="resultado-moeda"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
